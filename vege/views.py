@@ -18,7 +18,7 @@ def receipes(request):
         return redirect('/receipes')
 
     queryset = Receipe.objects.all()
-    queryset.delete()
+    # queryset.delete()
     
     if request.GET.get('search'):
         # print("search vale",request.GET.get('search'))
